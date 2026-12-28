@@ -1,22 +1,36 @@
 <h1 align="center">Hey, I'm Guilherme 👋</h1>
 
 <p align="center">
-  <em>Systems Analysis & Development student · Backend-focused · Building things that matter</em>
+  <em>Systems Analysis & Development student · Python Backend · AI-Augmented Development</em>
 </p>
 
 ---
 
 ### About me
 
-I'm a 19-year-old developer from Brazil, currently studying Systems Analysis and Development at SENAC. I'm focused on backend development and working on real-world projects that solve practical problems. I believe in writing code I actually understand — not just code that works.
+I'm a backend developer from Brazil, currently studying Systems Analysis and Development at UniFECAF. I work mainly with **Python and FastAPI**, and I also use **Java** and **JavaScript**. I use **Claude Code** and **ChatGPT** in my development workflow, and I believe in writing code I actually understand — not just code that works.
 
-Currently deepening my knowledge in **Java** and exploring **JavaScript** on the side.
+---
+
+### 🚀 Featured project
+
+**[NeteHub](https://web-production-ac9e6.up.railway.app)** — a SaaS for political offices in Brazil to manage citizen requests. I'm the only developer, from database design to production deploy.
+
+- Public portal where citizens submit a request and track it by protocol number
+- Team dashboard with metrics, status changes and reports
+- JWT authentication, password hashing and login rate limiting
+- **Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, Jinja2, JavaScript, Railway
+
+I also build custom software for small businesses at [Saturon](https://saturon.com.br).
 
 ---
 
 ### 🛠️ Technologies & Tools
 
 <p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" title="FastAPI" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" title="MySQL" width="40" height="40"/>
